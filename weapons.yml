@@ -1,0 +1,23 @@
+# 20 vũ khí mặc định. Chỉnh damage/cooldown tại đây.
+# Damage là sát thương cơ sở trước hệ số PvP/PvE.
+weapons:
+  ice_staff: {name: "&bTrượng Băng Thiên Tuyết", material: BLAZE_ROD, damage: 18, rarity: "THẦN CẤP", element: ICE}
+  flame_sword: {name: "&cLong Kiếm Hỏa Diệm", material: NETHERITE_SWORD, damage: 22, rarity: "THẦN CẤP", element: FIRE}
+  thunder_blades: {name: "&eSong Kiếm Lôi Thần", material: GOLDEN_SWORD, damage: 16, rarity: "THẦN CẤP", element: LIGHTNING}
+  ocean_trident: {name: "&bThương Hải Long Vương", material: TRIDENT, damage: 24, rarity: "THẦN CẤP", element: WATER}
+  divine_sword: {name: "&6Thần Kiếm Thiên Phạt", material: DIAMOND_SWORD, damage: 25, rarity: "THẦN CẤP", element: HOLY}
+  holy_blade: {name: "&fThánh Kiếm Quang Minh", material: IRON_SWORD, damage: 20, rarity: "THẦN CẤP", element: HOLY}
+  sun_moon_bow: {name: "&eCung Nhật Nguyệt", material: BOW, damage: 19, rarity: "THẦN CẤP", element: CELESTIAL}
+  immortal_spear: {name: "&aChiến Kích Bất Diệt", material: TRIDENT, damage: 26, rarity: "THẦN CẤP", element: DIVINE}
+  death_scythe: {name: "&5Lưỡi Hái Tử Thần", material: NETHERITE_HOE, damage: 9, rarity: "CẤM THUẬT", element: SHADOW}
+  blood_moon: {name: "&4Kiếm Huyết Nguyệt", material: NETHERITE_SWORD, damage: 9, rarity: "CẤM THUẬT", element: BLOOD}
+  void_staff: {name: "&5Quyền Trượng Hư Không", material: BLAZE_ROD, damage: 7, rarity: "CẤM THUẬT", element: VOID}
+  black_dragon: {name: "&8Ma Kiếm Hắc Long", material: NETHERITE_SWORD, damage: 10, rarity: "CẤM THUẬT", element: SHADOW}
+  shadow_daggers: {name: "&5Song Đao Ảnh Sát", material: IRON_SWORD, damage: 6, rarity: "CẤM THUẬT", element: SHADOW}
+  world_destroyer: {name: "&4Đại Kiếm Diệt Giới", material: NETHERITE_AXE, damage: 10, rarity: "CẤM THUẬT", element: VOID}
+  sky_dragon: {name: "&bLong Thương Thiên Không", material: TRIDENT, damage: 9, rarity: "HUYỀN THOẠI", element: WIND}
+  time_staff: {name: "&dTrượng Thời Không", material: AMETHYST_SHARD, damage: 7, rarity: "HUYỀN THOẠI", element: TIME}
+  soul_sword: {name: "&3Kiếm Linh Hồn", material: DIAMOND_SWORD, damage: 8, rarity: "HUYỀN THOẠI", element: SOUL}
+  divine_cannon: {name: "&6Pháo Thần Hủy Diệt", material: CROSSBOW, damage: 10, rarity: "HUYỀN THOẠI", element: ENERGY}
+  dual_god_axes: {name: "&b&lSong Thần Chiến Kích", material: DIAMOND_AXE, damage: 10, rarity: "TỐI THƯỢNG", element: DIVINE}
+  genesis_blade: {name: "&d&lKiếm Khởi Nguyên", material: NETHERITE_SWORD, damage: 30, rarity: "TỐI THƯỢNG", element: GENESIS}
